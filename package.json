@@ -1,0 +1,9 @@
+{
+  "name": "ghibli-catalogo",
+  "version": "1.0.0",
+  "description": "Catálogo de películas de Studio Ghibli con JavaScript Vanilla",
+  "scripts": {
+    "start": "npx http-server -p 8080 -o"
+  },
+  "license": "ISC"
+}

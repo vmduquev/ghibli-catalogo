@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+    <!-- Catálogo Studio Ghibli V_01 -->
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Juan Pablo, Victor">
+        <meta name="description" content="Catálogo de películas de Studio Ghibli consumiendo una API REST pública con JavaScript Vanilla.">
+        <title>Catálogo Studio Ghibli</title>
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+    <body>
+        <header class="header">
+            <h1>Studio Ghibli</h1>
+            <p>Catálogo de películas</p>
+        </header>
+
+        <main>
+            <p id="estado" class="estado" aria-live="polite"></p>
+            <section id="catalogo" class="catalogo"></section>
+            <nav id="paginacion" class="paginacion" aria-label="Paginación"></nav>
+        </main>
+
+        <footer class="footer">
+            <p>Datos: <a href="https://ghibliapi.vercel.app/" target="_blank" rel="noopener">Studio Ghibli API</a></p>
+        </footer>
+
+        <script type="module" src="js/main.js"></script>
+    </body>
+</html>
